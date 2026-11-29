@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Project Nox Requests - Label Standardization & Migration Tool.
 
-Migrates legacy GitHub issue labels to the 17 standardized official labels taxonomy
+Migrates legacy GitHub issue labels to the 18 standardized official labels taxonomy
 using clean, human-readable Brazilian Portuguese names.
 Supports:
   --dry-run   (simulates changes and generates backup, default)
@@ -20,9 +20,9 @@ from pathlib import Path
 
 REPOSITORY = "ProjectNox-org/project-nox-requests"
 
-# 17 Official Standard Labels in 5 Groups
+# 18 Official Standard Labels in 5 Groups
 STANDARD_LABELS = {
-    # Grupo 1 — Tipo (2)
+    # Grupo 1 — Tipo (3)
     "Mangá": {
         "color": "3b82f6",
         "description": "Fonte focada em leitura de mangás, manhwas, manhuas ou webtoons"
@@ -30,6 +30,10 @@ STANDARD_LABELS = {
     "Anime": {
         "color": "6366f1",
         "description": "Fonte focada em streaming de animes, animações ou filmes"
+    },
+    "Novel": {
+        "color": "14b8a6",
+        "description": "Fonte focada em leitura de light novels, web novels ou romances"
     },
 
     # Grupo 2 — Categoria (5)

@@ -70,6 +70,18 @@ const SAMPLE_ISSUES = [
     kindLabel: "Nova extensão",
     upvotes: 10,
     rawLabels: ["Nova extensão", "Mangá", "Em análise"]
+  },
+  {
+    number: 202,
+    title: "[Nova extensão]: Central Novel",
+    html_url: "https://github.com/ProjectNox-org/project-nox-requests/issues/202",
+    state: "open",
+    isOpen: true,
+    type: "novel",
+    kind: "new-extension",
+    kindLabel: "Nova extensão",
+    upvotes: 4,
+    rawLabels: ["Nova extensão", "Novel", "Em análise"]
   }
 ];
 
@@ -79,6 +91,11 @@ test("normalizes accents, spacing, and compact source names", () => {
   const res = guard.findSimilarIssues("MangaLivre", SAMPLE_ISSUES);
   assert.ok(res.results.length >= 1);
   assert.equal(res.results[0].issue.number, 201);
+
+  const novelRes = guard.findSimilarIssues("Central Novel", SAMPLE_ISSUES);
+  assert.ok(novelRes.results.length >= 1);
+  assert.equal(novelRes.results[0].issue.number, 202);
+  assert.equal(novelRes.results[0].issue.type, "novel");
 });
 
 test("extracts host stem when user pastes full URL", () => {

@@ -4,6 +4,7 @@
   "limits": {
     "manga_new_extension": 25,
     "anime_new_extension": 15,
+    "novel_new_extension": 15,
     "bug_reports": 50,
     "max_active_requests_per_user": 3
   },

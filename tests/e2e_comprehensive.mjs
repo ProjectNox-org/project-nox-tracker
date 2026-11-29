@@ -22,7 +22,9 @@ const AUDIT_DIR = path.resolve(
   ".local/share/antigravity/Nox-Workspace/documentacao/tracker-redesign-audit"
 );
 
-fs.mkdirSync(AUDIT_DIR, { recursive: true });
+if (!SKIP_SCREENSHOTS) {
+  fs.mkdirSync(AUDIT_DIR, { recursive: true });
+}
 
 const MIME = {
   ".html": "text/html; charset=utf-8",
@@ -91,6 +93,7 @@ async function runCoreTests(browserType, browserName, baseUrl) {
         makeIssue(125, { title: "<img src=x onerror=\"window.__xss=1\"> Cerise Scan XSS", html_url: "javascript:alert(1)", author: "\" onmouseover=\"window.__xss=2", state: "open", labels: [{ name: "type:manga" }, { name: "kind:bug" }] }),
         makeIssue(126, { title: "Issue Fechada Sem Label", state: "closed", labels: [] }),
         makeIssue(127, { title: "Título muito longo sem espaços https://exemplomuitolongosemespacos.example.com/caminho/gigante/para/testar/overflow/horizontal/no/card/日本語テスト", state: "open", labels: [{ name: "type:anime" }, { name: "kind:enhancement" }] }),
+        makeIssue(128, { title: "[Nova extensão]: Central Novel", state: "open", labels: [{ name: "Novel" }, { name: "Nova extensão" }] }),
         { number: 999, title: "PR Ignorado", state: "open", pull_request: { url: "..." }, labels: [] },
         ...Array.from({ length: 30 }, (_, idx) => makeIssue(200 + idx, { state: "open" }))
       ];
@@ -113,15 +116,15 @@ async function runCoreTests(browserType, browserName, baseUrl) {
       assert.equal(await page.locator("#resolution").count(), 0, "select #resolution deve ter sido removido");
       assert.equal(await page.locator("#state").count(), 0, "select #state deve ter sido removido");
 
-      // Assert counts: 34 open + 1 closed = 35 total (PR #999 excluded)
-      assert.equal(await page.locator('[data-stat="total"]').textContent(), "35");
-      assert.equal(await page.locator('[data-stat="open"]').textContent(), "34");
+      // Assert counts: 35 open + 1 closed = 36 total (PR #999 excluded)
+      assert.equal(await page.locator('[data-stat="total"]').textContent(), "36");
+      assert.equal(await page.locator('[data-stat="open"]').textContent(), "35");
       assert.equal(await page.locator('[data-stat="closed"]').textContent(), "1");
 
       // Assert progressive loading (24 initially + Mostrar mais)
       assert.equal(await page.locator(".ticket-card").count(), 24);
       await page.locator("#load-more-btn").click();
-      assert.equal(await page.locator(".ticket-card").count(), 34);
+      assert.equal(await page.locator(".ticket-card").count(), 35);
 
       // Assert contradictory label issue #123 is ABERTA
       const card123Text = await page.locator('.ticket-card[data-number="123"] .badge-state').textContent();
@@ -169,10 +172,24 @@ async function runCoreTests(browserType, browserName, baseUrl) {
       assert.ok(card126Text.includes("Fechada"));
       assert.ok(!card126Text.includes("Sem classificação"));
 
-      // Type filter scopes stats
+      // Type filter scopes stats cleanly across Mangá, Anime, and Novel
       await page.locator('[data-filter-stat="total"]').click();
       await page.locator('[data-filter-type="manga"]').click();
       assert.equal(await page.locator("#stats-scope").isVisible(), true);
+      assert.equal(await page.locator("#stats-scope").textContent(), "Escopo: Mangás");
+
+      await page.locator('[data-filter-type="novel"]').click();
+      assert.equal(await page.locator("#stats-scope").isVisible(), true);
+      assert.equal(await page.locator("#stats-scope").textContent(), "Escopo: Novels");
+      assert.equal(await page.locator('.ticket-card[data-number="128"]').count(), 1);
+      assert.equal(await page.locator('.ticket-card[data-number="128"] .tag-novel').textContent(), "📚 Novel");
+      assert.equal(await page.locator('.ticket-card[data-number="123"]').count(), 0);
+      assert.equal(await page.locator('.ticket-card[data-number="127"]').count(), 0);
+
+      await page.locator('[data-filter-type="anime"]').click();
+      assert.equal(await page.locator("#stats-scope").textContent(), "Escopo: Animes");
+      assert.equal(await page.locator('.ticket-card[data-number="128"]').count(), 0);
+
       await page.locator("#clear-filters").click();
 
       // Modal keyboard accessibility (Escape + Shift+Tab trap)

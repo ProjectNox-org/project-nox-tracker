@@ -35,6 +35,8 @@ TYPE_MAP = {
     "manga": "manga",
     "type:anime": "anime",
     "anime": "anime",
+    "type:novel": "novel",
+    "novel": "novel",
 }
 
 KIND_MAP = {
@@ -195,6 +197,7 @@ def filter_issues(issues, filters):
 def calculate_stats(issues, type_filter="all"):
     global_manga = sum(1 for i in issues if any(l.get("name", "").lower() in ("mangá", "manga", "type:manga") for l in i.get("labels", [])))
     global_anime = sum(1 for i in issues if any(l.get("name", "").lower() in ("anime", "type:anime") for l in i.get("labels", [])))
+    global_novel = sum(1 for i in issues if any(l.get("name", "").lower() in ("novel", "type:novel") for l in i.get("labels", [])))
 
     scoped = issues
     if type_filter != "all":
@@ -226,6 +229,7 @@ def calculate_stats(issues, type_filter="all"):
         "unclassified": unclassified,
         "global_manga": global_manga,
         "global_anime": global_anime,
+        "global_novel": global_novel,
     }
 
 
@@ -338,6 +342,8 @@ def run_tests():
         {"number": 2, "title": "Manga Fechado", "state": "closed", "labels": [{"name": "Mangá"}]},
         {"number": 3, "title": "Anime Aberto", "state": "open", "labels": [{"name": "Anime"}]},
         {"number": 4, "title": "Anime Fechado", "state": "closed", "labels": [{"name": "Anime"}]},
+        {"number": 5, "title": "Novel Aberto", "state": "open", "labels": [{"name": "Novel"}]},
+        {"number": 6, "title": "Novel Fechado", "state": "closed", "labels": [{"name": "Novel"}]},
     ]
     res_manga_open = filter_issues(dataset_mixed, {"type": "manga", "state": "open"})
     assert len(res_manga_open) == 1
@@ -358,6 +364,17 @@ def run_tests():
     print("✓ Cenário 8 aprovado: Filtro Anime + Abertos retorna estritamente animes abertos.")
 
     # -----------------------------------------------------------------
+    # CENÁRIO 8B: Filtro Novel + Abertos -> Somente novels abertos
+    # -----------------------------------------------------------------
+    print("\n[Cenário 8B] Filtro Novel + Abertos -> Somente novels abertos")
+    res_novel_open = filter_issues(dataset_mixed, {"type": "novel", "state": "open"})
+    assert len(res_novel_open) == 1
+    assert res_novel_open[0]["number"] == 5
+    assert res_novel_open[0]["type"] == "novel"
+    assert res_novel_open[0]["isOpen"] is True
+    print("✓ Cenário 8B aprovado: Filtro Novel + Abertos retorna estritamente novels abertos.")
+
+    # -----------------------------------------------------------------
     # CENÁRIO 9: Botão Atualizar -> Atualiza dados e contadores conjuntamente
     # -----------------------------------------------------------------
     print("\n[Cenário 9] Botão Atualizar -> Atualiza dados e contadores")
@@ -365,12 +382,14 @@ def run_tests():
     stats_all = calculate_stats(dataset_mixed, type_filter="all")
     stats_manga = calculate_stats(dataset_mixed, type_filter="manga")
     stats_anime = calculate_stats(dataset_mixed, type_filter="anime")
+    stats_novel = calculate_stats(dataset_mixed, type_filter="novel")
 
-    assert stats_all["total"] == 4 and stats_all["open"] == 2 and stats_all["closed"] == 2
+    assert stats_all["total"] == 6 and stats_all["open"] == 3 and stats_all["closed"] == 3
     assert stats_manga["total"] == 2 and stats_manga["open"] == 1 and stats_manga["closed"] == 1
     assert stats_anime["total"] == 2 and stats_anime["open"] == 1 and stats_anime["closed"] == 1
+    assert stats_novel["total"] == 2 and stats_novel["open"] == 1 and stats_novel["closed"] == 1
     # Contadores globais das pílulas preservados
-    assert stats_manga["global_manga"] == 2 and stats_manga["global_anime"] == 2
+    assert stats_manga["global_manga"] == 2 and stats_manga["global_anime"] == 2 and stats_manga["global_novel"] == 2
     print("✓ Cenário 9 aprovado: Contadores e listagens são atualizados harmonicamente e por escopo.")
 
     # -----------------------------------------------------------------

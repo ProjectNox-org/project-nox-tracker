@@ -21,13 +21,13 @@ O **Project Nox Tracker** reúne em uma interface web simples as demandas regist
 - **Estados oficiais:** apenas **Abertas** (`open`) e **Fechadas** (`closed`), refletindo diretamente o estado oficial no GitHub — o Tracker não inventa etiquetas próprias de andamento. Uma solicitação fechada não significa necessariamente que foi concluída; consulte a discussão da *Issue* no GitHub para ver o motivo.
 - **Resumo numérico:** os indicadores **Total**, **Abertas** e **Fechadas** mantêm sempre a relação `Total = Abertas + Fechadas`.
 
-Para instalar extensões no seu aplicativo, utilize os catálogos oficiais de distribuição: [Extensões de Mangá](https://github.com/ProjectNox-org/manga-extensoes) e [Extensões de Anime](https://github.com/ProjectNox-org/anime-extensoes).
+Para instalar extensões no seu aplicativo, utilize os catálogos oficiais de distribuição: [Extensões de Mangá](https://github.com/ProjectNox-org/manga-extensoes), [Extensões de Anime](https://github.com/ProjectNox-org/anime-extensoes) e [Extensões de Novel](https://github.com/ProjectNox-org/novel-extensoes).
 
 ## Como utilizar
 
 1. Acesse [**projectnox-org.github.io/project-nox-tracker**](https://projectnox-org.github.io/project-nox-tracker/) no navegador do computador ou celular.
 2. Use a barra de pesquisa para buscar por nome da extensão, título, autor ou número exato da solicitação (ex.: `#152` ou `152`; atalho `/` no teclado).
-3. Se quiser, filtre por **Mangás** ou **Animes** e escolha uma categoria.
+3. Se quiser, filtre por **Mangás**, **Animes** ou **Novels** e escolha uma categoria.
 4. Clique em **Total**, **Abertas** ou **Fechadas** para alternar o estado exibido (inicia em **Abertas**).
 5. Para consultar os detalhes ou votar com `👍`, utilize o botão **Ver e votar no GitHub** (ou **Ver solicitação no GitHub**, nas encerradas) disponível no cartão da solicitação.
 6. Ao clicar em **Abrir Solicitação**, utilize a busca rápida integrada do **Nox Duplicate Guard** para verificar se já existe pedido semelhante; se ainda não existir, escolha uma categoria para abrir o formulário oficial na [Central de Pedidos](https://github.com/ProjectNox-org/project-nox-requests).
@@ -38,7 +38,7 @@ Para instalar extensões no seu aplicativo, utilize os catálogos oficiais de di
 
 - **Indicadores interativos:** alternam entre `Total`, `Abertas` e `Fechadas` respeitando o filtro de tipo ativo.
 - **Pesquisa rápida:** busca por título/extensão, autor ou número exato com normalização de acentos e botão para limpar.
-- **Filtros por tipo e categoria:** `Todos | Mangás | Animes` e categorias `Nova extensão`, `Problema na extensão`, `Mudança de domínio`, `Fonte indisponível` e `Sugestão`.
+- **Filtros por tipo e categoria:** `Todos | Mangás | Animes | Novels` e categorias `Nova extensão`, `Problema na extensão`, `Mudança de domínio`, `Fonte indisponível` e `Sugestão`.
 - **Ordenação:** `Mais recentes` (padrão), `Atualizados recentemente`, `Mais votados` (reações `👍` / `+1` do GitHub) e `Mais antigos`.
 - **Listagem progressiva:** exibe 24 solicitações por bloco com botão **Mostrar mais**, mantendo pesquisa, filtros e totais sobre todo o conjunto carregado.
 - **Controle de movimento:** botão **Pausar animações** / **Retomar animações**, suporte a `prefers-reduced-motion` e suspensão automática com a aba em segundo plano.
@@ -67,6 +67,7 @@ O projeto é uma aplicação web estática hospedada no GitHub Pages:
 - [**Project Nox · Central de Pedidos**](https://github.com/ProjectNox-org/project-nox-requests) — Repositório oficial para abrir solicitações e relatar problemas.
 - [**Project Nox · Extensões de Mangá**](https://github.com/ProjectNox-org/manga-extensoes) — Catálogo oficial de extensões para Mihon e forks.
 - [**Project Nox · Extensões de Anime**](https://github.com/ProjectNox-org/anime-extensoes) — Catálogo oficial de extensões para Aniyomi, Anikku e forks.
+- [**Project Nox · Extensões de Novel**](https://github.com/ProjectNox-org/novel-extensoes) — Catálogo oficial de extensões para LNReader e forks.
 
 ## Desenvolvimento
 

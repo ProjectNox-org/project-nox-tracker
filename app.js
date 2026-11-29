@@ -50,7 +50,9 @@
     "mangá": "manga",
     "manga": "manga",
     "type:anime": "anime",
-    "anime": "anime"
+    "anime": "anime",
+    "type:novel": "novel",
+    "novel": "novel"
   };
 
   const KIND_MAP = {
@@ -68,7 +70,7 @@
     "sugestão": { key: "enhancement", label: "Sugestão", icon: "✨" }
   };
 
-  const VALID_TYPES = new Set(["all", "manga", "anime"]);
+  const VALID_TYPES = new Set(["all", "manga", "anime", "novel"]);
   const VALID_STATES = new Set(["all", "open", "closed"]);
   const VALID_CATEGORIES = new Set(["all", "new-extension", "bug", "domain", "dead-source", "enhancement"]);
   const VALID_SORTS = new Set(["recent", "updated", "demand", "oldest"]);
@@ -708,6 +710,9 @@
       } else if (filters.type === "anime") {
         el.statsScope.textContent = "Escopo: Animes";
         el.statsScope.hidden = false;
+      } else if (filters.type === "novel") {
+        el.statsScope.textContent = "Escopo: Novels";
+        el.statsScope.hidden = false;
       } else {
         el.statsScope.textContent = "";
         el.statsScope.hidden = true;
@@ -854,6 +859,11 @@
       animeTag.className = "badge-tag tag-anime";
       animeTag.textContent = "📺 Anime";
       tagsRow.appendChild(animeTag);
+    } else if (issue.type === "novel") {
+      const novelTag = document.createElement("span");
+      novelTag.className = "badge-tag tag-novel";
+      novelTag.textContent = "📚 Novel";
+      tagsRow.appendChild(novelTag);
     }
 
     const kindTag = document.createElement("span");
@@ -947,7 +957,7 @@
       chips.push({ label: `Busca: "${filters.search}"`, key: "search" });
     }
     if (filters.type !== defaults.type) {
-      const typeLabels = { manga: "Mangás", anime: "Animes" };
+      const typeLabels = { manga: "Mangás", anime: "Animes", novel: "Novels" };
       chips.push({ label: `Tipo: ${typeLabels[filters.type] || filters.type}`, key: "type" });
     }
     if (filters.state !== defaults.state) {
@@ -1060,7 +1070,7 @@
       return `${count} ${count === 1 ? "resultado encontrado" : "resultados encontrados"}`;
     }
 
-    const scopeSuffix = filters.type === "manga" ? " em Mangás" : filters.type === "anime" ? " em Animes" : "";
+    const scopeSuffix = filters.type === "manga" ? " em Mangás" : filters.type === "anime" ? " em Animes" : filters.type === "novel" ? " em Novels" : "";
     if (filters.state === "open") {
       return `${count} ${count === 1 ? "solicitação aberta" : "solicitações abertas"}${scopeSuffix}`;
     }
@@ -1389,7 +1399,7 @@
 
       const tagsText = document.createElement("span");
       tagsText.className = "dup-guard-item-meta";
-      const typeLabel = issue.type === "manga" ? "Mangá" : issue.type === "anime" ? "Anime" : "";
+      const typeLabel = issue.type === "manga" ? "Mangá" : issue.type === "anime" ? "Anime" : issue.type === "novel" ? "Novel" : "";
       const parts = [typeLabel, issue.kindLabel, item.matchReason].filter(Boolean);
       tagsText.textContent = parts.join(" · ");
       metaBottom.appendChild(tagsText);

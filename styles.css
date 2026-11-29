@@ -1096,6 +1096,12 @@ main#main-content {
   border-color: rgba(59, 130, 246, 0.24);
 }
 
+.badge-tag.tag-novel {
+  color: #5eead4;
+  background: rgba(20, 184, 166, 0.12);
+  border-color: rgba(20, 184, 166, 0.24);
+}
+
 .badge-tag.tag-adult {
   color: #fca5a5;
   background: rgba(239, 68, 68, 0.12);
@@ -1955,12 +1961,12 @@ main#main-content {
   .type-segmented {
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
   }
 
   .type-btn {
-    padding: 0 6px;
-    font-size: 0.8rem;
+    padding: 0 4px;
+    font-size: 0.78rem;
   }
 }
 
