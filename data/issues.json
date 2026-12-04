@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:57:21.819014+00:00",
+  "generated_at": "2026-12-04T20:29:13.234452+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -34,12 +34,12 @@
       "number": 188,
       "title": "[Problema na extensão]: Argos scan — Problema no log",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/188",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-11-30T18:50:23Z",
-      "updated_at": "2026-11-30T18:50:37Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-04T20:28:58Z",
+      "closed_at": "2026-12-04T20:28:49Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -48,10 +48,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
