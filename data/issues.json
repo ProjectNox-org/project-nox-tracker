@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:36:09.614413+00:00",
+  "generated_at": "2026-12-05T22:52:38.632690+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -34,12 +34,12 @@
       "number": 190,
       "title": "[Problema na extensão]: Portal yaoi — Problemas no portal yaoi",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/190",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-05T00:14:18Z",
-      "updated_at": "2026-12-05T00:14:25Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-05T22:52:24Z",
+      "closed_at": "2026-12-05T22:52:14Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -48,10 +48,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
