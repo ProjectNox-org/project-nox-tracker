@@ -11,9 +11,12 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 
+# Serializa a própria pipeline de dados: rajadas de repository_dispatch (um evento por issue)
+# esperam a vez em vez de disputar o mesmo arquivo no git.
 concurrency:
-  group: pages
+  group: tracker-data
   cancel-in-progress: false
 
 jobs:
@@ -49,15 +52,35 @@ jobs:
             echo "Alterações detectadas em data/issues.json."
           fi
 
+      # O snapshot é um retrato inteiro do GitHub. Rebase/merge de JSON nunca resolve conflito:
+      # quando duas execuções se cruzavam, o `git pull --rebase` abortava e o fechamento da issue
+      # só chegava na próxima cron. Aqui cada tentativa parte do main atual e regenera o arquivo.
       - name: Publicar dados alterados no repositório
         if: steps.check_diff.outputs.has_changes == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/issues.json
-          git commit -m "chore: update tracker data"
-          git pull --rebase origin main
-          git push
+          for attempt in 1 2 3 4 5; do
+            git fetch --quiet origin main
+            git reset --hard -q origin/main
+            python3 scripts/update_issues.py
+            if git diff --quiet -- data/issues.json; then
+              echo "Outra execução já publicou este estado; nada a enviar."
+              exit 0
+            fi
+            git add data/issues.json
+            git commit --quiet -m "chore: update tracker data"
+            if git push --quiet origin HEAD:main; then
+              echo "Snapshot publicado na tentativa ${attempt}."
+              exit 0
+            fi
+            echo "Push rejeitado na tentativa ${attempt}; regenerando sobre o main mais recente."
+            sleep $((attempt * 3))
+          done
+          echo "Não foi possível publicar data/issues.json após 5 tentativas." >&2
+          exit 1
 
       - name: Configurar GitHub Pages
         if: steps.check_diff.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
@@ -80,3 +103,24 @@ jobs:
         if: steps.check_diff.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
         id: deployment
         uses: actions/deploy-pages@v4
+
+      # Fecha o laço: se uma publicação de código concorrente sobrescreveu este snapshot com um
+      # artefato mais antigo, reenvia a publicação em vez de deixar o site servindo dado velho.
+      - name: Confirmar que o Pages serve o snapshot recém-publicado
+        if: steps.check_diff.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          expected=$(python3 -c "import json; print(json.load(open('data/issues.json'))['generated_at'])")
+          live=""
+          for _ in 1 2 3 4 5 6; do
+            live=$(curl -fsS "https://projectnox-org.github.io/project-nox-tracker/data/issues.json?ts=$(date +%s)" \
+              | python3 -c "import json,sys; print(json.load(sys.stdin)['generated_at'])" 2>/dev/null || true)
+            if [ "$live" = "$expected" ]; then
+              echo "GitHub Pages confirmou o snapshot $expected."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::warning::Pages ainda serve '$live' (esperado '$expected'); reenviando a publicação."
+          gh workflow run deploy-pages.yml --repo "$GITHUB_REPOSITORY" --ref main

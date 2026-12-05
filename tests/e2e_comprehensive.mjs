@@ -281,7 +281,7 @@ async function runCoreTests(browserType, browserName, baseUrl) {
 
       // Phase 3: 429 Rate Limit with Retry-After=1s blocks manual refresh, then recovers automatically after reset
       phase = 3;
-      await page.waitForFunction(() => document.querySelector("#updated")?.classList.contains("is-stale"), null, { timeout: 5000 });
+      await page.waitForFunction(() => document.querySelector("#updated")?.classList.contains("is-limited"), null, { timeout: 5000 });
       assert.equal(await page.locator('[data-stat="total"]').textContent(), "3");
       const callsBeforeManual = apiCalls;
       await page.locator("#refresh-data").click();
@@ -291,9 +291,9 @@ async function runCoreTests(browserType, browserName, baseUrl) {
       // Advance past Retry-After (1s) and restore healthy API response -> automatic recovery without page reload
       phase = 1;
       await page.waitForTimeout(1150);
-      await page.waitForFunction(() => apiCalls > 0 && !document.querySelector("#updated")?.classList.contains("is-stale"), null, { timeout: 5000 }).catch(() => {});
+      await page.waitForFunction(() => apiCalls > 0 && !document.querySelector("#updated")?.classList.contains("is-limited"), null, { timeout: 5000 }).catch(() => {});
       await page.locator("#refresh-data").click();
-      await page.waitForFunction(() => !document.querySelector("#updated")?.classList.contains("is-stale"), null, { timeout: 5000 });
+      await page.waitForFunction(() => !document.querySelector("#updated")?.classList.contains("is-limited"), null, { timeout: 5000 });
       assert.ok(apiCalls > callsBeforeManual, "Após reset da API, consulta controlada deve ser retomada");
 
       await context.close();
@@ -567,7 +567,7 @@ async function runCoreTests(browserType, browserName, baseUrl) {
         });
       });
       await page1.locator("#refresh-data").click();
-      await page2.waitForFunction(() => document.querySelector("#updated")?.classList.contains("is-stale"), null, { timeout: 5000 });
+      await page2.waitForFunction(() => document.querySelector("#updated")?.classList.contains("is-limited"), null, { timeout: 5000 });
       const countAtBlock = apiCallsAfter429;
       await page2.locator("#refresh-data").click();
       await page2.waitForTimeout(250);

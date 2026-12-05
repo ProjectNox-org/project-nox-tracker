@@ -39,6 +39,7 @@
   --state-closed-bg: rgba(148, 163, 184, 0.12);
   --state-closed-border: rgba(148, 163, 184, 0.30);
 
+  --state-info: #7db2ff;
   --state-error: #f87171;
   --state-error-bg: rgba(239, 68, 68, 0.12);
   --state-error-border: rgba(248, 113, 113, 0.35);
@@ -878,6 +879,10 @@ main#main-content {
 
 .sync-status.is-stale {
   color: var(--state-warn);
+}
+
+.sync-status.is-limited {
+  color: var(--state-info);
 }
 
 .sync-status.is-error {

@@ -266,8 +266,8 @@ async function runRegressionTests(browserType, browserName, baseUrl) {
       localStorage.setItem("project-nox-live-issues-v3-live-time", "2026-11-21T19:00:00Z");
       // Rate limit <15 de 2 horas atrás deve expirar automaticamente
       localStorage.setItem("project-nox-rate-limit-v3", JSON.stringify({ remaining: 10, until: 0, updatedAt: Date.now() - 2 * 3600 * 1000 }));
-      // Último sync há 70s (> 65s normais, < 180s throttled)
-      localStorage.setItem("project-nox-last-api-sync-time-v3", String(Date.now() - 70 * 1000));
+      // Último sync há 11 min (> intervalo de 10 min) → consulta no startup
+      localStorage.setItem("project-nox-last-api-sync-time-v3", String(Date.now() - 11 * 60 * 1000));
     });
 
     await page.route("**/data/issues.json*", route => {
@@ -288,7 +288,9 @@ async function runRegressionTests(browserType, browserName, baseUrl) {
     await page.waitForFunction(() => document.querySelector('[data-stat="open"]')?.textContent === "1", null, { timeout: 5000 });
     const statusBeforeApi = await page.locator("#updated").textContent();
     assert.ok(!statusBeforeApi.includes("Atualizado"), `Status antes da API não pode afirmar 'Atualizado': ${statusBeforeApi}`);
-    assert.ok(statusBeforeApi.includes("Cache local"), `Esperado 'Cache local', obtido: ${statusBeforeApi}`);
+    // O snapshot publicado vence o cache local, mesmo quando o cache tem carimbo de tempo maior.
+    assert.ok(statusBeforeApi.includes("Dados disponíveis"), `Esperado 'Dados disponíveis', obtido: ${statusBeforeApi}`);
+    assert.ok(!statusBeforeApi.includes("Cache local"), `Cache local não pode vencer o snapshot: ${statusBeforeApi}`);
     assert.equal(apiCalls, 1, "Consulta inicial à API deve ocorrer imediatamente no startup após expirar rate limit antigo");
 
     releaseApi();

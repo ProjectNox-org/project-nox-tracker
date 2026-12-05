@@ -36,10 +36,13 @@
 
   // Polling & Rate-Limit Safe Intervals
   const CHECK_INTERVAL = 10 * 1000;            // 10s lightweight snapshot check cycle
-  const GITHUB_API_MIN_INTERVAL = 65 * 1000;   // <= ~55 req/h safe for unauthenticated 60 req/h limit
+  // O snapshot publicado (data/issues.json) é a fonte primária: é regenerado 4x/hora e a cada
+  // evento de issue. A API do GitHub fica só como reconciliação ocasional, para caber no limite
+  // de 60 req/h por IP mesmo com várias abas ou visitantes atrás do mesmo NAT.
+  const GITHUB_API_MIN_INTERVAL = 10 * 60 * 1000;
   const THROTTLED_API_INTERVAL = 180 * 1000;   // 3 min when remaining quota < 15
   const RATE_LIMIT_STALE_MS = 60 * 60 * 1000;  // 1h GitHub core rate-limit window reset
-  const RECONCILE_INTERVAL = 10 * 60 * 1000;   // 10 min full inventory reconciliation
+  const RECONCILE_INTERVAL = 60 * 60 * 1000;   // 1 h full inventory reconciliation
   const FETCH_LOCK_TTL = 15 * 1000;            // 15s cross-tab lock TTL
   const MAX_SAFE_PAGES = 100;                  // Up to 10,000 issues safety ceiling
   const PAGE_SIZE = 24;
@@ -1163,6 +1166,40 @@
       el.ticketCount.textContent = formatResultsCountText(count);
     }
 
+    // Zero issues abertas é um estado real, não um filtro que escondeu resultados: diz isso
+    // explicitamente (com os contadores em 0) em vez de mandar o usuário restaurar filtros.
+    const noOpenAtAll = filters.state === "open"
+      && !filters.search.trim()
+      && filters.type === "all"
+      && filters.category === "all"
+      && !allIssues.some(issue => issue.isOpen);
+
+    if (count === 0 && noOpenAtAll) {
+      if (el.loadMoreBar) el.loadMoreBar.hidden = true;
+      renderStateMessage({
+        icon: "🎉",
+        title: "Nenhuma solicitação aberta.",
+        description: "Todas as solicitações registradas estão fechadas. Novos pedidos aparecem aqui assim que forem abertos.",
+        actions: [
+          {
+            label: "Ver todas as solicitações",
+            onClick: () => {
+              filters.state = "all";
+              applyInputsFromFilters();
+              syncToUrl();
+              renderTickets();
+            }
+          },
+          { label: "Abrir Central no GitHub", href: `${REPO_URL}/issues` }
+        ]
+      });
+      if (preserveScroll && (scrollY > 0 || scrollX > 0)) {
+        window.scrollTo(scrollX, scrollY);
+      }
+      restoreFocusedTicket(focusInfo);
+      return;
+    }
+
     if (count === 0) {
       if (el.loadMoreBar) el.loadMoreBar.hidden = true;
       renderStateMessage({
@@ -2064,7 +2101,7 @@
   function updateStatusText(dataSource) {
     if (!el.updated) return;
     activeDataSource = dataSource;
-    el.updated.classList.remove("is-stale", "is-error");
+    el.updated.classList.remove("is-stale", "is-error", "is-limited");
 
     const snapTime = generatedAt
       ? new Date(generatedAt).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })
@@ -2101,13 +2138,19 @@
       el.updated.textContent = "Exibindo os últimos dados disponíveis (offline).";
       el.updated.title = generatedAt ? `Dados em cache de ${snapDate} ${snapTime}` : "";
     } else if (dataSource === "rate_limited") {
-      el.updated.classList.add("is-stale");
-      el.updated.textContent = "Exibindo os últimos dados disponíveis. A atualização automática será retomada.";
-      el.updated.title = "Limite temporário da API pública do GitHub atingido";
+      // Limite da API é um detalhe da verificação, não uma dúvida sobre os dados: o snapshot
+      // publicado continua sendo o estado oficial e a data dele é mostrada sem alarme.
+      el.updated.classList.add("is-limited");
+      el.updated.textContent = snapTime
+        ? `Dados de ${snapDate} às ${snapTime} · API do GitHub temporariamente limitada`
+        : "Dados publicados · API do GitHub temporariamente limitada";
+      el.updated.title = "Limite temporário da API pública do GitHub. Os dados publicados continuam válidos.";
     } else if (dataSource === "stale_error") {
-      el.updated.classList.add("is-stale");
-      el.updated.textContent = "Exibindo os últimos dados disponíveis. A atualização automática será retomada.";
-      el.updated.title = "Falha temporária na consulta ao vivo";
+      el.updated.classList.add("is-limited");
+      el.updated.textContent = snapTime
+        ? `Dados de ${snapDate} às ${snapTime} · verificação ao vivo indisponível`
+        : "Dados publicados · verificação ao vivo indisponível";
+      el.updated.title = "Falha temporária na consulta ao vivo. Os dados publicados continuam válidos.";
     } else if (dataSource === "error") {
       el.updated.classList.add("is-error");
       el.updated.textContent = "Não foi possível carregar as solicitações.";
@@ -2124,11 +2167,15 @@
 
     const incomingSnapMs = parseTimestampMs(timestamp);
     if (isFullSnapshot && timestamp) {
-      if (snapshotGeneratedAtMs && incomingSnapMs && incomingSnapMs < snapshotGeneratedAtMs && dataSource === "published") {
-        return false;
+      // Só o snapshot publicado define a idade oficial dos dados. Um resultado da API é uma
+      // verificação; usá-lo aqui carimbava o relógio do navegador como data de publicação.
+      if (dataSource === "published") {
+        if (snapshotGeneratedAtMs && incomingSnapMs && incomingSnapMs < snapshotGeneratedAtMs) {
+          return false;
+        }
+        if (incomingSnapMs) snapshotGeneratedAtMs = incomingSnapMs;
+        generatedAt = timestamp;
       }
-      if (incomingSnapMs) snapshotGeneratedAtMs = Math.max(snapshotGeneratedAtMs, incomingSnapMs);
-      generatedAt = timestamp;
     } else if (timestamp && !generatedAt) {
       generatedAt = timestamp;
     }
@@ -2199,14 +2246,18 @@
 
     let lockAcquired = false;
     let lockRenewTimer = null;
+    let snapshotOk = true;
     try {
       // 1. Lightweight static snapshot check (~10s loop, 0 GitHub API quota cost)
       if (Date.now() - lastSnapshotCheckAt >= nextPollDelay()) {
         const snapResult = await fetchStaticSnapshotIfUpdated();
         lastSnapshotCheckAt = Date.now();
+        snapshotOk = !!(snapResult && (Array.isArray(snapResult.issues) || snapResult.notModified));
         if (snapResult && Array.isArray(snapResult.issues)) {
           const snapMs = parseTimestampMs(snapResult.generated_at);
-          if (!hasLoadedData || !snapshotGeneratedAtMs || snapMs > snapshotGeneratedAtMs) {
+          // `>=` de propósito: um snapshot republicado no mesmo segundo de um resultado ao vivo
+          // ainda precisa ser aplicado, senão o fechamento recém-publicado ficaria de fora.
+          if (!hasLoadedData || !snapshotGeneratedAtMs || snapMs >= snapshotGeneratedAtMs) {
             const reconciledSnap = currentRawIssues.length > 0
               ? reconcileFullSnapshot(snapResult.issues, currentRawIssues, snapMs)
               : snapResult.issues;
@@ -2266,26 +2317,28 @@
           }
         }
       } else {
-        if (rateLimitUntil > Date.now() && hasLoadedData) {
+        if (snapshotOk && rateLimitUntil > Date.now() && hasLoadedData) {
           updateStatusText("rate_limited");
         }
-        const cachedStr = safeStorageGet(CACHE_KEY);
-        const cachedTime = safeStorageGet(CACHE_TIME_KEY);
-        const cachedSig = safeStorageGet(CACHE_SIG_KEY);
-        if (cachedStr && cachedSig && cachedSig !== currentSignature) {
-          const parsed = JSON.parse(cachedStr);
-          const validated = sanitizeAndDeduplicateIssues(parsed);
-          if (validated) {
-            const storedApiTime = Number(safeStorageGet(STORAGE_LAST_API_SYNC_KEY) || 0);
-            const isRecentSync = storedApiTime > 0 && (Date.now() - storedApiTime) < THROTTLED_API_INTERVAL;
-            if (isRecentSync) lastCheckedAt = storedApiTime;
-            applyRawIssues(validated, cachedTime, isRecentSync ? "live" : "cached", false, { isFullSnapshot: false });
+        // Sem consulta à API nesta rodada, o snapshot já validado permanece na tela. Reaplicar o
+        // cache local por cima dele é o que fazia um ticket já fechado voltar a aparecer aberto.
+        if (!hasLoadedData) {
+          const cachedStr = safeStorageGet(CACHE_KEY);
+          const cachedTime = safeStorageGet(CACHE_TIME_KEY);
+          const cachedSig = safeStorageGet(CACHE_SIG_KEY);
+          if (cachedStr && cachedSig && cachedSig !== currentSignature) {
+            const parsed = JSON.parse(cachedStr);
+            const validated = sanitizeAndDeduplicateIssues(parsed);
+            if (validated) {
+              applyRawIssues(validated, cachedTime, "cached", false, { isFullSnapshot: false });
+            }
           }
         }
       }
     } catch (err) {
       const isRateLimit = err && err.message === "RATE_LIMITED";
-      const dataSource = isRateLimit ? "rate_limited" : "stale_error";
+      // Sem snapshot E sem API não há "dados publicados válidos": isso é offline, não uma cota.
+      const dataSource = !snapshotOk ? "offline" : (isRateLimit ? "rate_limited" : "stale_error");
       console.warn("Live GitHub API query failed or rate-limited:", err);
       if (hasLoadedData) {
         updateStatusText(dataSource);
@@ -2358,10 +2411,8 @@
 
     if (!rawIssues) {
       let cachedIssues = null;
-      let cachedTime = null;
       try {
         const cachedStr = safeStorageGet(CACHE_KEY);
-        cachedTime = safeStorageGet(CACHE_TIME_KEY);
         if (cachedStr) {
           const parsed = JSON.parse(cachedStr);
           const validated = sanitizeAndDeduplicateIssues(parsed);
@@ -2385,24 +2436,16 @@
             hasValidatedSnapshot = true;
             lastSnapshotCheckAt = Date.now();
 
-            const staticTime = parseTimestampMs(json.generated_at);
-            const cacheTimeVal = parseTimestampMs(cachedTime);
-            const cachedLiveTimeMs = parseTimestampMs(safeStorageGet(CACHE_LIVE_TIME_KEY));
-            const effectiveCacheTimeMs = Math.max(cacheTimeVal, cachedLiveTimeMs);
-
-            if (cachedIssues && effectiveCacheTimeMs > staticTime) {
-              rawIssues = cachedIssues;
-              generatedAt = cachedTime || (typeof json.generated_at === "string" ? json.generated_at : new Date(effectiveCacheTimeMs).toISOString());
-              dataSource = "cached";
-            } else {
-              rawIssues = validated;
-              generatedAt = typeof json.generated_at === "string" ? json.generated_at : new Date().toISOString();
-              dataSource = "published";
-              const snapSig = dataSignature(validated.map(normalizeIssue));
-              const storedSig = safeStorageGet(CACHE_SIG_KEY);
-              if (!cachedIssues || (storedSig && storedSig !== snapSig)) {
-                clearAllStoredEtagsAndPages();
-              }
+            // O snapshot publicado é o estado oficial e vence sempre. O cache local só serve
+            // quando o snapshot está inacessível (fallback "offline" abaixo): comparar carimbos
+            // de tempo deixava um cache antigo rebaixar issue fechada para aberta na tela.
+            rawIssues = validated;
+            generatedAt = parseTimestampMs(json.generated_at) ? json.generated_at : new Date().toISOString();
+            dataSource = "published";
+            const snapSig = dataSignature(validated.map(normalizeIssue));
+            const storedSig = safeStorageGet(CACHE_SIG_KEY);
+            if (!cachedIssues || (storedSig && storedSig !== snapSig)) {
+              clearAllStoredEtagsAndPages();
             }
 
             if (!lastReconcileTime) {
