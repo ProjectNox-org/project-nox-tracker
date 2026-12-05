@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T03:48:45.051612+00:00",
+  "generated_at": "2026-12-05T22:36:09.614413+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 191,
       "title": "[Problema na extensão]: MangaDash — Erro \"Dados de capítulo não encontrados\"",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/191",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-05T03:48:21Z",
-      "updated_at": "2026-12-05T03:48:31Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-05T22:35:52Z",
+      "closed_at": "2026-12-05T22:35:41Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -20,10 +20,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
