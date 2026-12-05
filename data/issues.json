@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-04T21:57:47.813546+00:00",
+  "generated_at": "2026-12-05T00:14:42.952486+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 190,
+      "title": "[Problema na extensão]: Portal yaoi — Problemas no portal yaoi",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/190",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-05T00:14:18Z",
+      "updated_at": "2026-12-05T00:14:25Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "mendesdayvison24-collab"
+      }
+    },
     {
       "number": 189,
       "title": "[Problema na extensão]: FuckNovelpia — FuckNovelpia reformulação do site",
