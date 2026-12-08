@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T23:00:19.922911+00:00",
+  "generated_at": "2026-12-08T23:02:14.916145+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 198,
       "title": "[Problema na extensão]: FuckNovelpia — Fucknovelpia quebrado",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/198",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "duplicate",
       "created_at": "2026-12-08T22:59:55Z",
-      "updated_at": "2026-12-08T23:00:10Z",
-      "closed_at": null,
+      "updated_at": "2026-12-08T23:02:06Z",
+      "closed_at": "2026-12-08T23:01:50Z",
       "comments": 1,
       "labels": [
         {
@@ -18,8 +18,8 @@
           "color": "ef4444"
         },
         {
-          "name": "Em análise",
-          "color": "eab308"
+          "name": "Duplicado",
+          "color": "475569"
         },
         {
           "name": "Novel",
