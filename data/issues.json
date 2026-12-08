@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:23:42.123349+00:00",
+  "generated_at": "2026-12-08T23:49:03.527929+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -98,12 +98,12 @@
       "number": 196,
       "title": "[Problema na extensão]: Mangaflix — Mangaflix não mostra obras que são classificadas como \"Adulto\" no site.",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/196",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-08T22:51:30Z",
-      "updated_at": "2026-12-08T22:51:38Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-08T23:48:49Z",
+      "closed_at": "2026-12-08T23:48:41Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -112,10 +112,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
