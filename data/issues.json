@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:19:26.129905+00:00",
+  "generated_at": "2026-12-08T23:23:42.123349+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -70,20 +70,16 @@
       "number": 197,
       "title": "[Problema na extensão]: Fucknovelpia — Fucknovelpia quebrado",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/197",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-08T22:57:15Z",
-      "updated_at": "2026-12-08T22:57:25Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-08T23:23:23Z",
+      "closed_at": "2026-12-08T23:23:16Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
           "color": "ef4444"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         },
         {
           "name": "Novel",
@@ -137,9 +133,9 @@
       "state": "closed",
       "state_reason": "completed",
       "created_at": "2026-12-08T22:15:16Z",
-      "updated_at": "2026-12-08T23:18:58Z",
+      "updated_at": "2026-12-08T23:21:43Z",
       "closed_at": "2026-12-08T23:18:51Z",
-      "comments": 0,
+      "comments": 1,
       "labels": [
         {
           "name": "Mangá",
