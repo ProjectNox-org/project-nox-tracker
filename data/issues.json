@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T22:09:37.551536+00:00",
+  "generated_at": "2026-12-08T22:13:35.293376+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 194,
       "title": "[Problema na extensão]: Mangaflix — Mangafix está lento e fica voltando e parando",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/194",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-08T22:08:04Z",
-      "updated_at": "2026-12-08T22:08:32Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-08T22:13:15Z",
+      "closed_at": "2026-12-08T22:13:07Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -20,10 +20,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
