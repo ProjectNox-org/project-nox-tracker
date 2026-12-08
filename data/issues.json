@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:11:17.328747+00:00",
+  "generated_at": "2026-12-08T02:38:54.793667+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -38,12 +38,12 @@
       "number": 192,
       "title": "[Problema na extensão]: Astratoons (PT-BR) — Astratoon",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/192",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-06T20:46:34Z",
-      "updated_at": "2026-12-06T20:46:43Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-08T02:38:38Z",
+      "closed_at": "2026-12-08T02:38:26Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -52,10 +52,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
