@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-08T20:18:00.839732+00:00",
+  "generated_at": "2026-12-08T22:09:37.551536+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 194,
+      "title": "[Problema na extensão]: Mangaflix — Mangafix está lento e fica voltando e parando",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/194",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-08T22:08:04Z",
+      "updated_at": "2026-12-08T22:08:32Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "Flyscorpionbr22"
+      }
+    },
     {
       "number": 193,
       "title": "[Nova extensão]: Anistream",
