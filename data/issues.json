@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T00:37:11.120674+00:00",
+  "generated_at": "2026-12-09T00:37:37.171118+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 202,
       "title": "[Sugestão]: Filtro de pesquisa e status das obras",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/202",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "not_planned",
       "created_at": "2026-12-09T00:36:45Z",
-      "updated_at": "2026-12-09T00:36:53Z",
-      "closed_at": null,
+      "updated_at": "2026-12-09T00:37:32Z",
+      "closed_at": "2026-12-09T00:37:32Z",
       "comments": 0,
       "labels": [
         {
