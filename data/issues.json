@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:03:15.947214+00:00",
+  "generated_at": "2026-12-09T23:45:57.605706+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -9,9 +9,9 @@
       "state": "closed",
       "state_reason": "completed",
       "created_at": "2026-12-09T21:13:33Z",
-      "updated_at": "2026-12-09T23:03:02Z",
+      "updated_at": "2026-12-09T23:08:46Z",
       "closed_at": "2026-12-09T23:02:48Z",
-      "comments": 1,
+      "comments": 2,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -62,11 +62,11 @@
       "number": 204,
       "title": "[Problema na extensão]: BLITZTOONS — BLITZTOONS ERRO 403",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/204",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-09T14:52:21Z",
-      "updated_at": "2026-12-09T14:52:31Z",
-      "closed_at": null,
+      "updated_at": "2026-12-09T23:45:33Z",
+      "closed_at": "2026-12-09T23:45:26Z",
       "comments": 0,
       "labels": [
         {
@@ -76,10 +76,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
