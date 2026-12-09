@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-09T00:03:50.745190+00:00",
+  "generated_at": "2026-12-09T00:24:22.097796+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 201,
+      "title": "[Problema na extensão]: MangaDash — Algumas obras nas atualizações do site não são mostradas no recentes da extensão",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/201",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-09T00:23:54Z",
+      "updated_at": "2026-12-09T00:24:04Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "SrCrono"
+      }
+    },
     {
       "number": 200,
       "title": "[Problema na extensão]: Lura Toon — Erro no Lura Toon",
