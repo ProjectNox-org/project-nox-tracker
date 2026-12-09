@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:14:05.171666+00:00",
+  "generated_at": "2026-12-09T22:09:13.769653+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -38,11 +38,11 @@
       "number": 205,
       "title": "[Problema na extensão]: Mangaflix — Obras com capítulo sem número apresentam erro.",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/205",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-09T15:08:07Z",
-      "updated_at": "2026-12-09T15:08:57Z",
-      "closed_at": null,
+      "updated_at": "2026-12-09T22:08:53Z",
+      "closed_at": "2026-12-09T22:08:44Z",
       "comments": 0,
       "labels": [
         {
@@ -52,10 +52,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
