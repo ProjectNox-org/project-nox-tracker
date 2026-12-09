@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-09T15:09:10.012554+00:00",
+  "generated_at": "2026-12-09T21:14:05.171666+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 206,
+      "title": "[Problema na extensão]: CorujaToon — HTTP 404 ao abrir capítulos",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/206",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-09T21:13:33Z",
+      "updated_at": "2026-12-09T21:13:44Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "mateuss8402"
+      }
+    },
     {
       "number": 205,
       "title": "[Problema na extensão]: Mangaflix — Obras com capítulo sem número apresentam erro.",
