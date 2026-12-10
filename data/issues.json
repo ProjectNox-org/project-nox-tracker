@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:45:57.605706+00:00",
+  "generated_at": "2026-12-10T00:12:30.175437+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -90,12 +90,12 @@
       "number": 203,
       "title": "[Mudança de domínio]: RedeToons",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/203",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-09T08:45:00Z",
-      "updated_at": "2026-12-09T08:45:10Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-10T00:12:12Z",
+      "closed_at": "2026-12-10T00:12:05Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Anime",
@@ -104,10 +104,6 @@
         {
           "name": "Mudança de domínio",
           "color": "06b6d4"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
