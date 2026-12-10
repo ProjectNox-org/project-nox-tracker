@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-10T00:12:30.175437+00:00",
+  "generated_at": "2026-12-10T00:26:40.341092+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 207,
+      "title": "[Nova extensão]: Superanimes",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/207",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-10T00:22:42Z",
+      "updated_at": "2026-12-10T00:26:18Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Anime",
+          "color": "6366f1"
+        },
+        {
+          "name": "Nova extensão",
+          "color": "8b5cf6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "minhaalt6-beep"
+      }
+    },
     {
       "number": 206,
       "title": "[Problema na extensão]: CorujaToon — HTTP 404 ao abrir capítulos",
