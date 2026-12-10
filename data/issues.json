@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-10T01:03:32.862384+00:00",
+  "generated_at": "2026-12-10T01:08:00.034826+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 213,
+      "title": "[Nova extensão]: Hentailegendado",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/213",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-10T01:07:26Z",
+      "updated_at": "2026-12-10T01:07:37Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Anime",
+          "color": "6366f1"
+        },
+        {
+          "name": "Nova extensão",
+          "color": "8b5cf6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        },
+        {
+          "name": "Conteúdo +18",
+          "color": "db2777"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "minhaalt6-beep"
+      }
+    },
     {
       "number": 212,
       "title": "[Nova extensão]: Superanimes.blog",
