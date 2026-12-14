@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T23:47:54.776232+00:00",
+  "generated_at": "2026-12-14T23:55:08.666247+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 224,
       "title": "[Nova extensão]: Web TV player",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/224",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-14T23:47:28Z",
-      "updated_at": "2026-12-14T23:47:37Z",
-      "closed_at": null,
+      "updated_at": "2026-12-14T23:54:43Z",
+      "closed_at": "2026-12-14T23:54:37Z",
       "comments": 0,
       "labels": [
         {
@@ -20,10 +20,6 @@
         {
           "name": "Nova extensão",
           "color": "8b5cf6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         },
         {
           "name": "Conteúdo +18",
@@ -42,11 +38,11 @@
       "number": 223,
       "title": "[Nova extensão]: Vibo player",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/223",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-14T23:42:07Z",
-      "updated_at": "2026-12-14T23:42:17Z",
-      "closed_at": null,
+      "updated_at": "2026-12-14T23:55:02Z",
+      "closed_at": "2026-12-14T23:54:55Z",
       "comments": 0,
       "labels": [
         {
@@ -56,10 +52,6 @@
         {
           "name": "Nova extensão",
           "color": "8b5cf6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         },
         {
           "name": "Conteúdo +18",
@@ -241,9 +233,9 @@
       "state": "open",
       "state_reason": null,
       "created_at": "2026-12-13T15:39:36Z",
-      "updated_at": "2026-12-13T15:39:51Z",
+      "updated_at": "2026-12-14T23:49:37Z",
       "closed_at": null,
-      "comments": 0,
+      "comments": 1,
       "labels": [
         {
           "name": "Anime",
@@ -259,8 +251,8 @@
         }
       ],
       "reactions": {
-        "total_count": 0,
-        "+1": 0
+        "total_count": 1,
+        "+1": 1
       },
       "author": {
         "login": "SrCrono"
