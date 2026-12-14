@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T18:58:58.459503+00:00",
+  "generated_at": "2026-12-14T20:52:51.816737+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 218,
       "title": "[Problema na extensão]: OneReader (PT-BR) — OneReader",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/218",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-14T18:58:24Z",
-      "updated_at": "2026-12-14T18:58:35Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-14T20:52:28Z",
+      "closed_at": "2026-12-14T20:52:19Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -20,10 +20,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
