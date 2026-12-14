@@ -47,7 +47,7 @@ jobs:
           mkdir _site
           cp index.html styles.css app.js particles.js duplicate-guard.js favicon.ico _site/
           cp -R assets data _site/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - id: deployment

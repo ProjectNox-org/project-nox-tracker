@@ -95,7 +95,7 @@ jobs:
 
       - name: Upload artefato Pages
         if: steps.check_diff.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
