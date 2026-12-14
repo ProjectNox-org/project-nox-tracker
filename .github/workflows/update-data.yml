@@ -102,7 +102,7 @@ jobs:
       - name: Publicar no GitHub Pages
         if: steps.check_diff.outputs.has_changes == 'true' || github.event_name == 'workflow_dispatch'
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       # Fecha o laço: se uma publicação de código concorrente sobrescreveu este snapshot com um
       # artefato mais antigo, reenvia a publicação em vez de deixar o site servindo dado velho.
