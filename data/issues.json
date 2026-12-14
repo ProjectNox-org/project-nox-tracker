@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-14T23:26:09.842683+00:00",
+  "generated_at": "2026-12-14T23:36:38.077607+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 222,
+      "title": "[Problema na extensão]: Rede canais — Problemas na extensão",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/222",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-14T23:36:06Z",
+      "updated_at": "2026-12-14T23:36:21Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Anime",
+          "color": "6366f1"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "vijordao09"
+      }
+    },
     {
       "number": 221,
       "title": "[Mudança de domínio]: Series flix now",
