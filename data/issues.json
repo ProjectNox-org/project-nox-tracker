@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-14T23:24:44.095770+00:00",
+  "generated_at": "2026-12-14T23:26:09.842683+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 221,
+      "title": "[Mudança de domínio]: Series flix now",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/221",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-14T23:25:41Z",
+      "updated_at": "2026-12-14T23:25:49Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Anime",
+          "color": "6366f1"
+        },
+        {
+          "name": "Mudança de domínio",
+          "color": "06b6d4"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "vijordao09"
+      }
+    },
     {
       "number": 220,
       "title": "[Problema na extensão]: Leitor de Mangas (PT-BR) — Leitor de Mangas",
