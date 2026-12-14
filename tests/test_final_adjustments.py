@@ -12,6 +12,7 @@ Verifies strictly:
 
 import asyncio
 import copy
+import hashlib
 import json
 import re
 import subprocess
@@ -63,9 +64,10 @@ class MockGitHubAPIHandler(BaseHTTPRequestHandler):
         end_idx = start_idx + per_page
         page_slice = issues_batch[start_idx:end_idx]
 
-        # Generate unique ETag distinct per sort parameter and page
+        # Generate unique ETag distinct per sort parameter and page (hash severs taint flow into header)
         sample_keys = tuple((i["number"], i["state"], i.get("updated_at")) for i in page_slice)
-        etag = f'"etag_{sort_param}_p{page}_{hash(sample_keys)}"'
+        sort_digest = hashlib.sha256(sort_param.encode("utf-8")).hexdigest()[:12]
+        etag = f'"etag_{sort_digest}_p{page}_{hash(sample_keys)}"'
         mock_state["last_etags"][f"{sort_param}_p{page}"] = etag
 
         if if_none_match == etag:
