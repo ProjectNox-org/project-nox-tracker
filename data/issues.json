@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-14T23:17:41.302867+00:00",
+  "generated_at": "2026-12-14T23:24:44.095770+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 220,
+      "title": "[Problema na extensão]: Leitor de Mangas (PT-BR) — Leitor de Mangas",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/220",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-14T23:24:13Z",
+      "updated_at": "2026-12-14T23:24:21Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "otto09-cmd"
+      }
+    },
     {
       "number": 219,
       "title": "[Mudança de domínio]: Pobrefliz irish",
