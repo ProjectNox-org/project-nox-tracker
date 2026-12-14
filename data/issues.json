@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-14T20:54:43.377739+00:00",
+  "generated_at": "2026-12-14T23:17:41.302867+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 219,
+      "title": "[Mudança de domínio]: Pobrefliz irish",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/219",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-14T23:17:08Z",
+      "updated_at": "2026-12-14T23:17:18Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Anime",
+          "color": "6366f1"
+        },
+        {
+          "name": "Mudança de domínio",
+          "color": "06b6d4"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "vijordao09"
+      }
+    },
     {
       "number": 218,
       "title": "[Problema na extensão]: OneReader (PT-BR) — OneReader",
