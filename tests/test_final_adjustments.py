@@ -13,6 +13,7 @@ Verifies strictly:
 import asyncio
 import copy
 import json
+import re
 import subprocess
 import sys
 import time
@@ -43,7 +44,7 @@ class MockGitHubAPIHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         query = urllib.parse.urlparse(self.path).query
         params = urllib.parse.parse_qs(query)
-        sort_param = params.get("sort", ["created"])[0]
+        sort_param = re.sub(r"[^a-zA-Z0-9_-]", "", params.get("sort", ["created"])[0]) or "created"
         page = int(params.get("page", ["1"])[0])
         per_page = int(params.get("per_page", ["100"])[0])
 

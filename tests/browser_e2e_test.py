@@ -182,16 +182,16 @@ async def run_tests():
             # TEST 2: Validar tickets renderizados no carregamento padrão
             # -----------------------------------------------------------
             print("\n[TESTE 2] Validar tickets exibidos no padrão Abertos (created_at DESC)")
-            card_numbers = await client.eval_js("""
+            rendered_ticket_ids = await client.eval_js("""
                 Array.from(document.querySelectorAll('#tickets .ticket-card'))
                      .map(c => Number(c.getAttribute('data-number')))
             """)
-            print(f"  → Total de cards renderizados: {len(card_numbers)}")
-            print(f"  → Tickets exibidos no DOM: {card_numbers}")
+            print(f"  → Total de items renderizados: {len(rendered_ticket_ids)}")
+            print(f"  → Tickets exibidos no DOM: {rendered_ticket_ids}")
 
-            assert len(card_numbers) == expected_open_count, f"ERRO: Esperado {expected_open_count} tickets abertos, obtido {len(card_numbers)}"
-            assert card_numbers[0] == first_open_num, f"ERRO: Primeiro ticket deveria ser #{first_open_num}, obtido #{card_numbers[0]}"
-            assert card_numbers == expected_open_numbers, f"Ordem inesperada: {card_numbers}"
+            assert len(rendered_ticket_ids) == expected_open_count, f"ERRO: Esperado {expected_open_count} tickets abertos, obtido {len(rendered_ticket_ids)}"
+            assert rendered_ticket_ids[0] == first_open_num, f"ERRO: Primeiro ticket deveria ser #{first_open_num}, obtido #{rendered_ticket_ids[0]}"
+            assert rendered_ticket_ids == expected_open_numbers, f"Ordem inesperada: {rendered_ticket_ids}"
             print(f"  ✓ SUCESSO: Exatamente {expected_open_count} tickets abertos renderizados em ordem de criação recente, com #{first_open_num} no topo!")
 
             # -----------------------------------------------------------
@@ -270,16 +270,16 @@ async def run_tests():
             # Clicar em limpar filtros
             await client.eval_js("document.querySelector('#clear-filters').click()")
             await asyncio.sleep(0.2)
-            cards_after_clear = await client.eval_js("document.querySelectorAll('#tickets .ticket-card').length")
-            sort_after_clear = await client.eval_js("document.querySelector('#sort').value")
-            state_after_clear = await client.eval_js("document.querySelector('#state').value")
-            first_card_num = await client.eval_js("Number(document.querySelector('#tickets .ticket-card').getAttribute('data-number'))")
+            visible_tickets_after_reset = await client.eval_js("document.querySelectorAll('#tickets .ticket-card').length")
+            sort_after_reset = await client.eval_js("document.querySelector('#sort').value")
+            filter_status_after_reset = await client.eval_js("document.querySelector('#state').value")
+            top_ticket_id = await client.eval_js("Number(document.querySelector('#tickets .ticket-card').getAttribute('data-number'))")
 
-            print(f"  → Após reset: {cards_after_clear} cards | state='{state_after_clear}' | sort='{sort_after_clear}' | primeiro card=#{first_card_num}")
-            assert cards_after_clear == expected_open_count, f"Esperado {expected_open_count} cards abertos após reset, obtido {cards_after_clear}"
-            assert state_after_clear == "open", f"Esperado state='open' após reset, obtido '{state_after_clear}'"
-            assert sort_after_clear == "recent", f"Esperado sort='recent' após reset, obtido '{sort_after_clear}'"
-            assert first_card_num == first_open_num, f"Primeiro card após reset deveria ser #{first_open_num}, obtido #{first_card_num}"
+            print(f"  → Após reset: {visible_tickets_after_reset} tickets | filter='{filter_status_after_reset}' | sort='{sort_after_reset}' | topo=#{top_ticket_id}")
+            assert visible_tickets_after_reset == expected_open_count, f"Esperado {expected_open_count} tickets abertos após reset, obtido {visible_tickets_after_reset}"
+            assert filter_status_after_reset == "open", f"Esperado state='open' após reset, obtido '{filter_status_after_reset}'"
+            assert sort_after_reset == "recent", f"Esperado sort='recent' após reset, obtido '{sort_after_reset}'"
+            assert top_ticket_id == first_open_num, f"Primeiro card após reset deveria ser #{first_open_num}, obtido #{top_ticket_id}"
             print(f"  ✓ SUCESSO: Limpar filtros restaura exatamente Abertos + Mais recentes com #{first_open_num} no topo!")
 
             # -----------------------------------------------------------
