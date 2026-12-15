@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:57:58.567942+00:00",
+  "generated_at": "2026-12-15T20:40:13.208087+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -9,9 +9,9 @@
       "state": "closed",
       "state_reason": "completed",
       "created_at": "2026-12-15T04:02:18Z",
-      "updated_at": "2026-12-15T19:57:32Z",
+      "updated_at": "2026-12-15T20:07:34Z",
       "closed_at": "2026-12-15T19:57:32Z",
-      "comments": 0,
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -226,11 +226,11 @@
       "number": 219,
       "title": "[Mudança de domínio]: Pobrefliz irish",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/219",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-14T23:17:08Z",
-      "updated_at": "2026-12-14T23:17:18Z",
-      "closed_at": null,
+      "updated_at": "2026-12-15T20:39:39Z",
+      "closed_at": "2026-12-15T20:39:39Z",
       "comments": 0,
       "labels": [
         {
@@ -242,8 +242,8 @@
           "color": "06b6d4"
         },
         {
-          "name": "Em análise",
-          "color": "eab308"
+          "name": "Concluído",
+          "color": "10b981"
         }
       ],
       "reactions": {
