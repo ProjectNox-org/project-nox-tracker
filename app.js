@@ -2533,3 +2533,97 @@
     init();
   }
 })();
+
+// LivePix donation prompt (1x/day per Brasilia date key)
+(() => {
+  'use strict';
+
+  const STORAGE_KEY = 'nox_donation_prompt_seen_day';
+  const SHOW_DELAY_MS = 2800;
+  const DATE_KEY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
+  const BRASILIA_OFFSET_MS = 3 * 60 * 60 * 1000;
+
+  function getBrasiliaDateKey(nowMs = Date.now()) {
+    const safeMs = Number.isFinite(nowMs) ? nowMs : Date.now();
+    try {
+      const formatted = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'America/Sao_Paulo',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+      }).format(new Date(safeMs));
+      if (DATE_KEY_PATTERN.test(formatted)) return formatted;
+    } catch {
+      // Fallback deterministic UTC-3 if Intl fails
+    }
+    return new Date(safeMs - BRASILIA_OFFSET_MS).toISOString().slice(0, 10);
+  }
+
+  function getSafeStorage() {
+    try {
+      return window.localStorage || null;
+    } catch {
+      return null;
+    }
+  }
+
+  function hasSeenToday() {
+    const storage = getSafeStorage();
+    if (!storage) return false;
+    try {
+      return storage.getItem(STORAGE_KEY) === getBrasiliaDateKey();
+    } catch {
+      return false;
+    }
+  }
+
+  function markSeenToday() {
+    const storage = getSafeStorage();
+    if (!storage) return;
+    try {
+      storage.setItem(STORAGE_KEY, getBrasiliaDateKey());
+    } catch {
+      // Ignore quota/private mode errors
+    }
+  }
+
+  function initDonationPrompt() {
+    const prompt = document.getElementById('nox-donation-prompt');
+    if (!prompt || hasSeenToday()) return;
+
+    let closed = false;
+
+    function hide() {
+      closed = true;
+      markSeenToday();
+      prompt.hidden = true;
+    }
+
+    const timer = window.setTimeout(() => {
+      if (closed || hasSeenToday()) return;
+      markSeenToday();
+      prompt.hidden = false;
+    }, SHOW_DELAY_MS);
+
+    const closeBtn = prompt.querySelector('[data-nox-donation-close]');
+    const dismissBtn = prompt.querySelector('[data-nox-donation-dismiss]');
+    const ctaBtn = prompt.querySelector('[data-nox-donation-cta]');
+
+    if (closeBtn) closeBtn.addEventListener('click', hide);
+    if (dismissBtn) dismissBtn.addEventListener('click', hide);
+    if (ctaBtn) ctaBtn.addEventListener('click', hide);
+
+    window.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !prompt.hidden) {
+        window.clearTimeout(timer);
+        hide();
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initDonationPrompt);
+  } else {
+    initDonationPrompt();
+  }
+})();

@@ -80,6 +80,9 @@
             </svg>
             <span class="nav-label">Discord</span>
           </a>
+          <a class="community-link livepix-link" href="https://livepix.gg/projectnox" target="_blank" rel="noopener noreferrer" aria-label="Apoiar o Project Nox via Pix" title="Apoiar o Project Nox via Pix">
+            <span class="livepix-label">♡ Apoiar</span>
+          </a>
           <button class="button primary header-cta" id="open-ticket" type="button" aria-haspopup="dialog">
             <svg class="btn-plus-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="2.5" x2="8" y2="13.5"></line><line x1="2.5" y1="8" x2="13.5" y2="8"></line></svg>
             <span class="btn-text-full">Abrir Solicitação</span>
@@ -254,6 +257,7 @@
             <a href="https://github.com/ProjectNox-org/project-nox-tracker" target="_blank" rel="noopener noreferrer">Código-fonte do Tracker</a>
             <a href="https://discord.com/invite/qNAMYUEmGj" target="_blank" rel="noopener noreferrer">Discord</a>
             <a href="https://web.canary.fluxer.app/invite/q456UCVt" target="_blank" rel="noopener noreferrer">Fluxer</a>
+            <a href="https://livepix.gg/projectnox" target="_blank" rel="noopener noreferrer">Apoiar</a>
             <a href="https://github.com/ProjectNox-org/project-nox-tracker/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">GNU AGPL-3.0</a>
           </div>
         </div>
@@ -387,6 +391,25 @@
       </div>
 
     <!-- Scripts -->
+    <div class="donation-prompt-card" id="nox-donation-prompt" role="complementary" aria-label="Apoiar o Project Nox" hidden>
+      <div class="donation-top-accent" aria-hidden="true"></div>
+      <div class="donation-header">
+        <div class="donation-brand-row">
+          <img src="assets/logo-header.png?v=4.1.0" alt="" width="24" height="24" class="donation-brand-mark" />
+          <span class="donation-kicker">APOIE O PROJECT NOX</span>
+        </div>
+        <button type="button" class="donation-close-btn" data-nox-donation-close aria-label="Fechar aviso de apoio">×</button>
+      </div>
+      <div class="donation-body">
+        <h2 class="donation-title">O Project Nox vive com o apoio da comunidade</h2>
+        <p class="donation-desc">Cada contribuição ajuda a manter todo o ecossistema Project Nox ativo, gratuito e sem anúncios — custeando infraestrutura e ferramentas (VPS, Discloud, domínios e serviços) e apoiando a equipe, colaboradores e o pessoal da scan.</p>
+      </div>
+      <div class="donation-actions">
+        <a href="https://livepix.gg/projectnox" target="_blank" rel="noopener noreferrer" class="donation-cta-btn" data-nox-donation-cta>♡ Apoiar via Pix ↗</a>
+        <button type="button" class="donation-dismiss-btn" data-nox-donation-dismiss>Agora não</button>
+      </div>
+    </div>
+
     <script src="particles.js?v=3.2.0" defer></script>
     <script src="duplicate-guard.js?v=1.0.0" defer></script>
     <script src="app.js?v=3.4.0" defer></script>
