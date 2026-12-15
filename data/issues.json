@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:11:20.420622+00:00",
+  "generated_at": "2026-12-15T22:10:14.021684+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -130,11 +130,11 @@
       "number": 222,
       "title": "[Problema na extensão]: Rede canais — Problemas na extensão",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/222",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-14T23:36:06Z",
-      "updated_at": "2026-12-14T23:36:21Z",
-      "closed_at": null,
+      "updated_at": "2026-12-15T22:09:52Z",
+      "closed_at": "2026-12-15T22:09:44Z",
       "comments": 0,
       "labels": [
         {
@@ -144,10 +144,6 @@
         {
           "name": "Anime",
           "color": "6366f1"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
@@ -165,9 +161,9 @@
       "state": "closed",
       "state_reason": "completed",
       "created_at": "2026-12-14T23:25:41Z",
-      "updated_at": "2026-12-15T21:10:48Z",
+      "updated_at": "2026-12-15T21:15:32Z",
       "closed_at": "2026-12-15T21:10:48Z",
-      "comments": 0,
+      "comments": 1,
       "labels": [
         {
           "name": "Anime",
