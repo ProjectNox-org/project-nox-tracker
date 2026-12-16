@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:44:29.926704+00:00",
+  "generated_at": "2026-12-16T17:55:43.978776+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -317,7 +317,7 @@
       "state": "closed",
       "state_reason": "completed",
       "created_at": "2026-12-13T15:39:36Z",
-      "updated_at": "2026-12-16T17:44:06Z",
+      "updated_at": "2026-12-16T17:55:11Z",
       "closed_at": "2026-12-16T17:43:56Z",
       "comments": 2,
       "labels": [
@@ -328,6 +328,10 @@
         {
           "name": "Nova extensão",
           "color": "8b5cf6"
+        },
+        {
+          "name": "Concluído",
+          "color": "10b981"
         }
       ],
       "reactions": {
