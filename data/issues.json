@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-16T18:08:18.790738+00:00",
+  "generated_at": "2026-12-16T18:16:43.526767+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 228,
+      "title": "[Nova extensão]: Unitv",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/228",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-16T18:16:04Z",
+      "updated_at": "2026-12-16T18:16:15Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Anime",
+          "color": "6366f1"
+        },
+        {
+          "name": "Nova extensão",
+          "color": "8b5cf6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        },
+        {
+          "name": "Conteúdo +18",
+          "color": "db2777"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "vijordao09"
+      }
+    },
     {
       "number": 227,
       "title": "[Nova extensão]: Hq mania",
