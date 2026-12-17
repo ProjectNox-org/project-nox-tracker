@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:45:34.688349+00:00",
+  "generated_at": "2026-12-17T18:08:56.839852+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -130,12 +130,12 @@
       "number": 230,
       "title": "[Problema na extensão]: MangaFire — HTTP 404, verifique o site na Webview",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/230",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-17T11:02:47Z",
-      "updated_at": "2026-12-17T11:02:56Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-17T18:08:54Z",
+      "closed_at": "2026-12-17T18:08:24Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -144,10 +144,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
