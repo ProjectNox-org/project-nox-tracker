@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T20:51:36.146804+00:00",
+  "generated_at": "2026-12-17T21:25:45.254635+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 235,
       "title": "[Problema na extensão]: Barry Animes — Resolver um problema de atualização eu acho",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/235",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-17T20:51:04Z",
-      "updated_at": "2026-12-17T20:51:20Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-17T21:25:21Z",
+      "closed_at": "2026-12-17T21:25:12Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -20,10 +20,6 @@
         {
           "name": "Anime",
           "color": "6366f1"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
