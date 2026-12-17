@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-17T01:48:42.445371+00:00",
+  "generated_at": "2026-12-17T10:39:17.143409+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 229,
+      "title": "[Problema na extensão]: Mangas brasuka — Erro aurora no mangas brasuka",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/229",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-17T10:38:48Z",
+      "updated_at": "2026-12-17T10:38:57Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "Flyscorpionbr22"
+      }
+    },
     {
       "number": 228,
       "title": "[Nova extensão]: Unitv",
