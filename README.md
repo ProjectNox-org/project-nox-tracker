@@ -17,7 +17,6 @@
 </p>
 
 > [!IMPORTANT]
-> [**Acessar o Project Nox Tracker**](https://projectnox-org.github.io/project-nox-tracker/)
 >
 > Este painel serve para **consultar e acompanhar solicitações** — ele não instala extensões diretamente nos aplicativos. Para consultar sem interagir, **não é necessário ter conta no GitHub**. Para abrir um novo pedido ou votar com `👍`, é necessário entrar com uma conta gratuita no GitHub.
 
@@ -33,7 +32,6 @@ Para instalar extensões no seu aplicativo, utilize os catálogos oficiais de di
 
 ## Como utilizar
 
-1. Acesse [**projectnox-org.github.io/project-nox-tracker**](https://projectnox-org.github.io/project-nox-tracker/) no navegador do computador ou celular.
 2. Use a barra de pesquisa para buscar por nome da extensão, título, autor ou número exato da solicitação (ex.: `#152` ou `152`; atalho `/` no teclado).
 3. Se quiser, filtre por **Mangás**, **Animes** ou **Novels** e escolha uma categoria.
 4. Clique em **Total**, **Abertas** ou **Fechadas** para alternar o estado exibido (inicia em **Abertas**).
