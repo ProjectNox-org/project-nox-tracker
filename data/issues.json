@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-18T06:09:35.481154+00:00",
+  "generated_at": "2026-12-19T08:16:41.452643+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 236,
+      "title": "[Problema na extensão]: Xxx YAOI — Não carrega imagens para leitura",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/236",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-19T08:16:10Z",
+      "updated_at": "2026-12-19T08:16:23Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "luanarbritto-commits"
+      }
+    },
     {
       "number": 235,
       "title": "[Problema na extensão]: Barry Animes — Resolver um problema de atualização eu acho",
