@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:17:06.130059+00:00",
+  "generated_at": "2026-12-20T19:45:09.062650+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -34,12 +34,12 @@
       "number": 238,
       "title": "[Problema na extensão]: Manhuarm — Manhuarm erros de página",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/238",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-20T12:39:01Z",
-      "updated_at": "2026-12-20T12:39:15Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-20T19:44:41Z",
+      "closed_at": "2026-12-20T19:44:26Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -48,10 +48,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
