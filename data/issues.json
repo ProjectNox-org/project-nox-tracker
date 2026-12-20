@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-20T05:48:47.786031+00:00",
+  "generated_at": "2026-12-20T12:39:39.680253+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 238,
+      "title": "[Problema na extensão]: Manhuarm — Manhuarm erros de página",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/238",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-20T12:39:01Z",
+      "updated_at": "2026-12-20T12:39:15Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "LUCASGYNBR"
+      }
+    },
     {
       "number": 237,
       "title": "[Problema na extensão]: Monte tai — Não aparecendo as obras do Montei tai",
