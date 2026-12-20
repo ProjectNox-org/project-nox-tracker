@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T00:52:37.784472+00:00",
+  "generated_at": "2026-12-20T01:15:57.206674+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 237,
       "title": "[Problema na extensão]: Monte tai — Não aparecendo as obras do Montei tai",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/237",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-19T16:00:35Z",
-      "updated_at": "2026-12-19T16:01:01Z",
-      "closed_at": null,
+      "updated_at": "2026-12-20T01:15:35Z",
+      "closed_at": "2026-12-20T01:15:24Z",
       "comments": 0,
       "labels": [
         {
@@ -20,10 +20,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
@@ -41,9 +37,9 @@
       "state": "closed",
       "state_reason": "completed",
       "created_at": "2026-12-19T08:16:10Z",
-      "updated_at": "2026-12-20T00:52:05Z",
+      "updated_at": "2026-12-20T00:57:26Z",
       "closed_at": "2026-12-20T00:52:05Z",
-      "comments": 0,
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
