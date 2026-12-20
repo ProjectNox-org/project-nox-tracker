@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20T15:46:26.139016+00:00",
+  "generated_at": "2026-12-20T19:17:06.130059+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 239,
       "title": "[Problema na extensão]: XXXYAOI — Erro solicita atualização de extensão",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/239",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-20T15:45:51Z",
-      "updated_at": "2026-12-20T15:46:02Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-20T19:16:47Z",
+      "closed_at": "2026-12-20T19:16:32Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -20,10 +20,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
