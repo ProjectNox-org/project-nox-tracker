@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-20T20:50:45.087492+00:00",
+  "generated_at": "2026-12-20T23:45:24.478282+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 241,
+      "title": "[Problema na extensão]: FuckNovelpia — Fucknovelpia problemas de reprodução de capítulo",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/241",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-20T23:44:37Z",
+      "updated_at": "2026-12-20T23:44:53Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        },
+        {
+          "name": "Novel",
+          "color": "14b8a6"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "mikhg397-cmyk"
+      }
+    },
     {
       "number": 240,
       "title": "[Problema na extensão]: Xxxyaoi — Erro de DNS e VPN privado na Scan XXXYAOI",
