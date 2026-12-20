@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-20T12:39:39.680253+00:00",
+  "generated_at": "2026-12-20T15:46:26.139016+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 239,
+      "title": "[Problema na extensão]: XXXYAOI — Erro solicita atualização de extensão",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/239",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-20T15:45:51Z",
+      "updated_at": "2026-12-20T15:46:02Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "luanarbritto-commits"
+      }
+    },
     {
       "number": 238,
       "title": "[Problema na extensão]: Manhuarm — Manhuarm erros de página",
