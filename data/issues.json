@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-21T11:31:49.994787+00:00",
+  "generated_at": "2026-12-21T18:10:08.307467+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 244,
+      "title": "[Nova extensão]: Mighty Scan",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/244",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-21T18:09:19Z",
+      "updated_at": "2026-12-21T18:09:35Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Nova extensão",
+          "color": "8b5cf6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        },
+        {
+          "name": "Conteúdo +18",
+          "color": "db2777"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "ShanaraEshily"
+      }
+    },
     {
       "number": 243,
       "title": "[Problema na extensão]: ToonLivre — ToonLivre Capítulo sem carregar",
@@ -69,9 +105,9 @@
       "state": "closed",
       "state_reason": "completed",
       "created_at": "2026-12-20T20:50:06Z",
-      "updated_at": "2026-12-21T11:31:15Z",
+      "updated_at": "2026-12-21T11:39:39Z",
       "closed_at": "2026-12-21T11:31:15Z",
-      "comments": 3,
+      "comments": 5,
       "labels": [
         {
           "name": "Problema na extensão",
