@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T08:53:59.629251+00:00",
+  "generated_at": "2026-12-21T09:23:39.262946+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 243,
       "title": "[Problema na extensão]: ToonLivre — ToonLivre Capítulo sem carregar",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/243",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-21T08:53:25Z",
-      "updated_at": "2026-12-21T08:53:47Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-21T09:23:02Z",
+      "closed_at": "2026-12-21T09:22:51Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -20,10 +20,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
