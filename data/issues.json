@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:58:17.690897+00:00",
+  "generated_at": "2026-12-21T11:31:49.994787+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -37,9 +37,9 @@
       "state": "closed",
       "state_reason": "completed",
       "created_at": "2026-12-20T23:44:37Z",
-      "updated_at": "2026-12-21T09:57:37Z",
+      "updated_at": "2026-12-21T10:11:55Z",
       "closed_at": "2026-12-21T09:57:37Z",
-      "comments": 0,
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -66,12 +66,12 @@
       "number": 240,
       "title": "[Problema na extensão]: Xxxyaoi — Erro de DNS e VPN privado na Scan XXXYAOI",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/240",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-20T20:50:06Z",
-      "updated_at": "2026-12-20T20:50:20Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-21T11:31:15Z",
+      "closed_at": "2026-12-21T11:31:15Z",
+      "comments": 3,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -82,8 +82,8 @@
           "color": "3b82f6"
         },
         {
-          "name": "Em análise",
-          "color": "eab308"
+          "name": "Concluído",
+          "color": "10b981"
         }
       ],
       "reactions": {
@@ -129,9 +129,9 @@
       "state": "closed",
       "state_reason": "completed",
       "created_at": "2026-12-20T12:39:01Z",
-      "updated_at": "2026-12-20T19:44:41Z",
+      "updated_at": "2026-12-21T11:14:22Z",
       "closed_at": "2026-12-20T19:44:26Z",
-      "comments": 1,
+      "comments": 2,
       "labels": [
         {
           "name": "Problema na extensão",
