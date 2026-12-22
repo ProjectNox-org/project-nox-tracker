@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T23:57:57.991263+00:00",
+  "generated_at": "2026-12-22T00:00:55.248916+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 245,
       "title": "[Problema na extensão]: Xxxyaoi — Bloqueio permanente de IP xxxyaoi",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/245",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-21T23:57:10Z",
-      "updated_at": "2026-12-21T23:57:24Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-22T00:00:35Z",
+      "closed_at": "2026-12-22T00:00:15Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -20,10 +20,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
