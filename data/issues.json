@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-24T06:45:06.237874+00:00",
+  "generated_at": "2026-12-24T15:24:39.954008+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 250,
+      "title": "[Problema na extensão]: SaikaiScan — SaikaiScan erro 403",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/250",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-24T15:24:03Z",
+      "updated_at": "2026-12-24T15:24:17Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "DarkstaIkers"
+      }
+    },
     {
       "number": 249,
       "title": "[Nova extensão]: zumitoon",
