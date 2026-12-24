@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-24T15:24:39.954008+00:00",
+  "generated_at": "2026-12-24T19:23:02.068082+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 251,
+      "title": "[Sugestão]: HentaiHaven",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/251",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-24T19:22:26Z",
+      "updated_at": "2026-12-24T19:22:41Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Sugestão",
+          "color": "ec4899"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "OscarFelipee"
+      }
+    },
     {
       "number": 250,
       "title": "[Problema na extensão]: SaikaiScan — SaikaiScan erro 403",
@@ -27,8 +55,8 @@
         }
       ],
       "reactions": {
-        "total_count": 0,
-        "+1": 0
+        "total_count": 1,
+        "+1": 1
       },
       "author": {
         "login": "DarkstaIkers"
