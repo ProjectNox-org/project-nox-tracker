@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-25T07:08:34.756420+00:00",
+  "generated_at": "2026-12-25T07:14:20.503869+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 254,
+      "title": "[Sugestão]: Bug no app",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/254",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-25T07:13:43Z",
+      "updated_at": "2026-12-25T07:13:55Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Sugestão",
+          "color": "ec4899"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "nagodohub"
+      }
+    },
     {
       "number": 253,
       "title": "[Nova extensão]: Leryaoi",
