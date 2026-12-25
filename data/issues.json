@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:13:41.518573+00:00",
+  "generated_at": "2026-12-25T04:18:50.172469+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -126,12 +126,12 @@
       "number": 248,
       "title": "[Problema na extensão]: Portal yaoi — Portal yaoi não carregar no aplicativo",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/248",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-24T02:03:09Z",
-      "updated_at": "2026-12-25T04:13:07Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-25T04:18:18Z",
+      "closed_at": "2026-12-25T04:18:18Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
