@@ -23,7 +23,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Validar sintaxe e testes unitários
         run: |
           node --check app.js
@@ -41,14 +41,14 @@ jobs:
           NODE_PATH=/tmp/pw-runner/node_modules node tests/e2e_duplicate_guard.mjs --no-screenshots
           NODE_PATH=/tmp/pw-runner/node_modules node tests/e2e_sync_regressions.mjs
           NODE_PATH=/tmp/pw-runner/node_modules node tests/e2e_tracker_sync.mjs
-      - uses: actions/configure-pages@v6
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Preparar arquivos estáticos
         run: |
           mkdir _site
           cp index.html styles.css app.js particles.js duplicate-guard.js favicon.ico _site/
           cp -R assets data _site/
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d2d04e342629a3f51346 # v5.0.1
