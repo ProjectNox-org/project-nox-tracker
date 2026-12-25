@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:18:50.172469+00:00",
+  "generated_at": "2026-12-25T04:55:51.671236+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -62,12 +62,12 @@
       "number": 250,
       "title": "[Problema na extensão]: SaikaiScan — SaikaiScan erro 403",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/250",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-24T15:24:03Z",
-      "updated_at": "2026-12-24T15:24:17Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-25T04:55:41Z",
+      "closed_at": "2026-12-25T04:55:18Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -76,10 +76,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
