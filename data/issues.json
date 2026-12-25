@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:53:20.987370+00:00",
+  "generated_at": "2026-12-25T03:38:55.611671+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -190,12 +190,12 @@
       "number": 246,
       "title": "[Problema na extensão]: Manhuarm — erro mensagem não é possível resolver",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/246",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-22T10:16:46Z",
-      "updated_at": "2026-12-22T10:16:59Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-25T03:38:29Z",
+      "closed_at": "2026-12-25T03:38:17Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Problema na extensão",
@@ -204,10 +204,6 @@
         {
           "name": "Mangá",
           "color": "3b82f6"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
