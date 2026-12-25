@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-25T07:14:20.503869+00:00",
+  "generated_at": "2026-12-25T07:20:12.734822+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 254,
       "title": "[Sugestão]: Bug no app",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/254",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-25T07:13:43Z",
-      "updated_at": "2026-12-25T07:13:55Z",
-      "closed_at": null,
-      "comments": 0,
+      "updated_at": "2026-12-25T07:19:47Z",
+      "closed_at": "2026-12-25T07:19:34Z",
+      "comments": 1,
       "labels": [
         {
           "name": "Sugestão",
           "color": "ec4899"
-        },
-        {
-          "name": "Em análise",
-          "color": "eab308"
         }
       ],
       "reactions": {
