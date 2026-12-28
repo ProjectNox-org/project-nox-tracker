@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-28T00:12:42.329047+00:00",
+  "generated_at": "2026-12-28T13:28:35.979477+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 261,
+      "title": "[Problema na extensão]: Tomato — erro no login por email/senha e HTTP 403 / No available videos no player",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/261",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-28T13:27:55Z",
+      "updated_at": "2026-12-28T13:28:07Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Anime",
+          "color": "6366f1"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "Valthre"
+      }
+    },
     {
       "number": 259,
       "title": "[Nova extensão]: Drive de pobre",
