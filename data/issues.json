@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:08:53.778420+00:00",
+  "generated_at": "2026-12-28T21:10:22.715587+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
@@ -9,7 +9,7 @@
       "state": "open",
       "state_reason": null,
       "created_at": "2026-12-28T13:27:55Z",
-      "updated_at": "2026-12-28T13:28:07Z",
+      "updated_at": "2026-12-28T21:09:30Z",
       "closed_at": null,
       "comments": 0,
       "labels": [
@@ -22,8 +22,8 @@
           "color": "6366f1"
         },
         {
-          "name": "Em análise",
-          "color": "eab308"
+          "name": "Concluído",
+          "color": "10b981"
         }
       ],
       "reactions": {
