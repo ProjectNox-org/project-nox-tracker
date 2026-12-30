@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-28T21:14:40.372421+00:00",
+  "generated_at": "2026-12-30T17:05:47.115028+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 262,
+      "title": "[Problema na extensão]: lycantoons — Os safados da lycantoons bloqueando IP de usuário de extensão",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/262",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-30T17:05:10Z",
+      "updated_at": "2026-12-30T17:05:25Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Problema na extensão",
+          "color": "ef4444"
+        },
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "oscarlimasilva"
+      }
+    },
     {
       "number": 261,
       "title": "[Problema na extensão]: Tomato — erro no login por email/senha e HTTP 403 / No available videos no player",
