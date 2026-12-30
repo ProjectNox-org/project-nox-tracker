@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-30T18:37:47.098051+00:00",
+  "generated_at": "2026-12-30T20:46:51.271369+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
+    {
+      "number": 263,
+      "title": "[Nova extensão]: Ler Mangá",
+      "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/263",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-12-30T20:46:03Z",
+      "updated_at": "2026-12-30T20:46:16Z",
+      "closed_at": null,
+      "comments": 0,
+      "labels": [
+        {
+          "name": "Mangá",
+          "color": "3b82f6"
+        },
+        {
+          "name": "Nova extensão",
+          "color": "8b5cf6"
+        },
+        {
+          "name": "Em análise",
+          "color": "eab308"
+        }
+      ],
+      "reactions": {
+        "total_count": 0,
+        "+1": 0
+      },
+      "author": {
+        "login": "SrCrono"
+      }
+    },
     {
       "number": 262,
       "title": "[Problema na extensão]: lycantoons — Os safados da lycantoons bloqueando IP dos usuário da extensão",
