@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T20:46:51.271369+00:00",
+  "generated_at": "2026-12-31T06:52:50.446194+00:00",
   "repository": "ProjectNox-org/project-nox-requests",
   "issues": [
     {
       "number": 263,
       "title": "[Nova extensão]: Ler Mangá",
       "html_url": "https://github.com/ProjectNox-org/project-nox-requests/issues/263",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "created_at": "2026-12-30T20:46:03Z",
-      "updated_at": "2026-12-30T20:46:16Z",
-      "closed_at": null,
+      "updated_at": "2026-12-31T06:52:18Z",
+      "closed_at": "2026-12-31T06:52:18Z",
       "comments": 0,
       "labels": [
         {
@@ -22,8 +22,8 @@
           "color": "8b5cf6"
         },
         {
-          "name": "Em análise",
-          "color": "eab308"
+          "name": "Concluído",
+          "color": "10b981"
         }
       ],
       "reactions": {
